@@ -1,0 +1,1 @@
+OTP SCAM DETECTION REPORT\nGenerated: 19-11-2025 11:05:37\n\nDETECTION HISTORY:\n------------------------------------------------------------\n[11:05:06] SCAM (35%) → scam.wav\n[11:05:16] SAFE (90%) → real.wav\n\nReport to: www.cybercrime.gov.in | Helpline: 1930
